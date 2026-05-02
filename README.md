@@ -1,3 +1,5 @@
+#**VIBE CODED APP**
+
 # FCast Mobile
 
 A React Native app for casting video streams to [FCast](https://fcast.org) receivers on your local network. Browse the web, detect video URLs, and cast them directly to any FCast-compatible device.
