@@ -15,9 +15,21 @@ type IconSymbolName = keyof typeof MAPPING;
  */
 const MAPPING = {
   'house.fill': 'home',
+  'house': 'home',
   'paperplane.fill': 'send',
   'chevron.left.forwardslash.chevron.right': 'code',
   'chevron.right': 'chevron-right',
+  'globe': 'language',
+  'cast': 'cast',
+  'play.fill': 'play-arrow',
+  'pause.fill': 'pause',
+  'stop.fill': 'stop',
+  'arrow.left': 'arrow-back',
+  'arrow.clockwise': 'refresh',
+  'xmark': 'close',
+  'tv': 'tv',
+  'wifi': 'wifi',
+  'link': 'link',
 } as IconMapping;
 
 /**

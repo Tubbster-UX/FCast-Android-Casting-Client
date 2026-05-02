@@ -1,0 +1,12 @@
+{
+  "name": "fcast-sdk",
+  "version": "1.0.0",
+  "description": "FCast sender SDK Expo native module",
+  "main": "index.ts",
+  "files": [
+    "android",
+    "expo-module.config.json",
+    "index.ts",
+    "src"
+  ]
+}
