@@ -1,14 +1,14 @@
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { Globe, ShieldAlert } from 'lucide-react-native';
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { WebView } from 'react-native-webview';
 import type { ShouldStartLoadRequest, WebViewNavigation } from 'react-native-webview/lib/WebViewTypes';
 
 import { BrowserToolbar } from '@/components/browser/browser-toolbar';
-import { MediaPanel } from '@/components/browser/media-panel';
 import type { DetectedMedia } from '@/components/browser/media-panel';
+import { MediaPanel } from '@/components/browser/media-panel';
 import { MiniCastBar } from '@/components/browser/mini-cast-bar';
 import { Colors } from '@/constants/theme';
 import { useFCast } from '@/context/fcast-context';

@@ -1,17 +1,17 @@
 import * as Notifications from 'expo-notifications';
+import type { DeviceInfo } from 'fcast-sdk';
 import { Wifi } from 'lucide-react-native';
 import React, { useEffect, useRef } from 'react';
 import { ActivityIndicator, Alert, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import type { DeviceInfo } from 'fcast-sdk';
 
+import { DeviceList } from '@/components/cast/device-list';
+import { PendingCastCard } from '@/components/cast/pending-cast-card';
+import { PlaybackPanel } from '@/components/cast/playback-panel';
 import { Colors } from '@/constants/theme';
 import { useFCast } from '@/context/fcast-context';
 import { useColorScheme } from '@/hooks/use-color-scheme';
 import { dismissCastNotification, sendCastNotification } from '@/utils/cast-notifications';
-import { DeviceList } from '@/components/cast/device-list';
-import { PendingCastCard } from '@/components/cast/pending-cast-card';
-import { PlaybackPanel } from '@/components/cast/playback-panel';
 
 export default function ReceiversScreen() {
   const colorScheme = useColorScheme();

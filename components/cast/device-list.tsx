@@ -1,7 +1,7 @@
+import type { DeviceInfo } from 'fcast-sdk';
 import { Monitor, Wifi } from 'lucide-react-native';
 import React from 'react';
 import { ActivityIndicator, Pressable, StyleSheet, Text, View } from 'react-native';
-import type { DeviceInfo } from 'fcast-sdk';
 
 import { Colors } from '@/constants/theme';
 import { useColorScheme } from '@/hooks/use-color-scheme';
